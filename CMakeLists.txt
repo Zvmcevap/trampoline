@@ -4,7 +4,18 @@ set(CMAKE_CXX_FLAGS  "-O3 -fexceptions -fPIC -fno-common -ffast-math")
 
 
 find_package(Python3 COMPONENTS Interpreter Development REQUIRED)
-find_package(pybind11 CONFIG REQUIRED)
+
+# Tell CMake where pip installed pybind11
+execute_process(
+    COMMAND "${Python3_EXECUTABLE}" -m pybind11 --cmakedir
+    OUTPUT_VARIABLE PYBIND11_CMAKE_DIR
+    OUTPUT_STRIP_TRAILING_WHITESPACE
+)
+list(APPEND CMAKE_PREFIX_PATH "${PYBIND11_CMAKE_DIR}")
+
+find_package(pybind11 REQUIRED)
+
+# find_package(pybind11 CONFIG REQUIRED)
 
 find_package(MPI REQUIRED)
 find_package(BLAS REQUIRED)
