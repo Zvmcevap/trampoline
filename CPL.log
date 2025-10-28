@@ -1,0 +1,64 @@
+[2025-10-28 10:06:11.715] [CustomPythonLogger] [critical] CustomPythonLogger started
+[2025-10-28 10:06:11.715] [CustomPythonLogger] [critical] CPP - size = 4; rank = 8
+[2025-10-28 10:06:11.715] [CustomPythonLogger] [warning] CPP - Biqbin::compute() started,
+params: {'what': 'params', 'where': 'pyCompute'}
+[2025-10-28 10:06:11.715] [CustomPythonLogger] [debug] CPP - Bqibin::wrapped_heuristic() start; heur_count = 1
+[2025-10-28 10:06:11.715] [CustomPythonLogger] [debug] PYT - PyBiqbin.run_heuristic(self)
+[2025-10-28 10:06:11.715] [CustomPythonLogger] [debug] CPP - Biqibin::wrapped_heuristic() end; heur value = 13
+[2025-10-28 10:06:11.715] [CustomPythonLogger] [debug] CPP - Biqbin::compute() ended, returning: {'heuristic_result': 13.0}
+[2025-10-28 10:06:11.719] [CustomPythonLogger] [critical] CustomPythonLogger started
+[2025-10-28 10:06:11.719] [CustomPythonLogger] [critical] CPP - size = 1; rank = 8
+[2025-10-28 10:06:11.719] [CustomPythonLogger] [warning] CPP - Biqbin::compute() started,
+params: {'what': 'params', 'where': 'pyCompute'}
+[2025-10-28 10:06:11.719] [CustomPythonLogger] [debug] CPP - Bqibin::wrapped_heuristic() start; heur_count = 1
+[2025-10-28 10:06:11.719] [CustomPythonLogger] [debug] PYT - PyBiqbin.run_heuristic(self)
+[2025-10-28 10:06:11.719] [CustomPythonLogger] [debug] CPP - Biqibin::wrapped_heuristic() end; heur value = 13
+[2025-10-28 10:06:11.719] [CustomPythonLogger] [debug] CPP - Biqbin::compute() ended, returning: {'heuristic_result': 13.0}
+[2025-10-28 10:06:11.715] [CustomPythonLogger] [critical] CustomPythonLogger started
+[2025-10-28 10:06:11.715] [CustomPythonLogger] [critical] CPP - size = 5; rank = 8
+[2025-10-28 10:06:11.715] [CustomPythonLogger] [warning] CPP - Biqbin::compute() started,
+params: {'what': 'params', 'where': 'pyCompute'}
+[2025-10-28 10:06:11.715] [CustomPythonLogger] [debug] CPP - Bqibin::wrapped_heuristic() start; heur_count = 1
+[2025-10-28 10:06:11.715] [CustomPythonLogger] [debug] PYT - PyBiqbin.run_heuristic(self)
+[2025-10-28 10:06:11.715] [CustomPythonLogger] [debug] CPP - Biqibin::wrapped_heuristic() end; heur value = 13
+[2025-10-28 10:06:11.715] [CustomPythonLogger] [debug] CPP - Biqbin::compute() ended, returning: {'heuristic_result': 13.0}
+[2025-10-28 10:06:11.728] [CustomPythonLogger] [critical] CustomPythonLogger started
+[2025-10-28 10:06:11.728] [CustomPythonLogger] [critical] CPP - size = 2; rank = 8
+[2025-10-28 10:06:11.728] [CustomPythonLogger] [warning] CPP - Biqbin::compute() started,
+params: {'what': 'params', 'where': 'pyCompute'}
+[2025-10-28 10:06:11.728] [CustomPythonLogger] [debug] CPP - Bqibin::wrapped_heuristic() start; heur_count = 1
+[2025-10-28 10:06:11.728] [CustomPythonLogger] [debug] PYT - PyBiqbin.run_heuristic(self)
+[2025-10-28 10:06:11.728] [CustomPythonLogger] [debug] CPP - Biqibin::wrapped_heuristic() end; heur value = 13
+[2025-10-28 10:06:11.728] [CustomPythonLogger] [debug] CPP - Biqbin::compute() ended, returning: {'heuristic_result': 13.0}
+[2025-10-28 10:06:11.728] [CustomPythonLogger] [critical] CustomPythonLogger started
+[2025-10-28 10:06:11.728] [CustomPythonLogger] [critical] CPP - size = 3; rank = 8
+[2025-10-28 10:06:11.728] [CustomPythonLogger] [warning] CPP - Biqbin::compute() started,
+params: {'what': 'params', 'where': 'pyCompute'}
+[2025-10-28 10:06:11.728] [CustomPythonLogger] [debug] CPP - Bqibin::wrapped_heuristic() start; heur_count = 1
+[2025-10-28 10:06:11.728] [CustomPythonLogger] [debug] PYT - PyBiqbin.run_heuristic(self)
+[2025-10-28 10:06:11.728] [CustomPythonLogger] [debug] CPP - Biqibin::wrapped_heuristic() end; heur value = 13
+[2025-10-28 10:06:11.728] [CustomPythonLogger] [debug] CPP - Biqbin::compute() ended, returning: {'heuristic_result': 13.0}
+[2025-10-28 10:06:11.726] [CustomPythonLogger] [critical] CustomPythonLogger started
+[2025-10-28 10:06:11.726] [CustomPythonLogger] [critical] CPP - size = 6; rank = 8
+[2025-10-28 10:06:11.726] [CustomPythonLogger] [warning] CPP - Biqbin::compute() started,
+params: {'what': 'params', 'where': 'pyCompute'}
+[2025-10-28 10:06:11.726] [CustomPythonLogger] [debug] CPP - Bqibin::wrapped_heuristic() start; heur_count = 1
+[2025-10-28 10:06:11.726] [CustomPythonLogger] [debug] PYT - PyBiqbin.run_heuristic(self)
+[2025-10-28 10:06:11.726] [CustomPythonLogger] [debug] CPP - Biqibin::wrapped_heuristic() end; heur value = 13
+[2025-10-28 10:06:11.726] [CustomPythonLogger] [debug] CPP - Biqbin::compute() ended, returning: {'heuristic_result': 13.0}
+[2025-10-28 10:06:11.719] [CustomPythonLogger] [critical] CustomPythonLogger started
+[2025-10-28 10:06:11.719] [CustomPythonLogger] [critical] CPP - size = 7; rank = 8
+[2025-10-28 10:06:11.719] [CustomPythonLogger] [warning] CPP - Biqbin::compute() started,
+params: {'what': 'params', 'where': 'pyCompute'}
+[2025-10-28 10:06:11.719] [CustomPythonLogger] [debug] CPP - Bqibin::wrapped_heuristic() start; heur_count = 1
+[2025-10-28 10:06:11.719] [CustomPythonLogger] [debug] PYT - PyBiqbin.run_heuristic(self)
+[2025-10-28 10:06:11.719] [CustomPythonLogger] [debug] CPP - Biqibin::wrapped_heuristic() end; heur value = 13
+[2025-10-28 10:06:11.719] [CustomPythonLogger] [debug] CPP - Biqbin::compute() ended, returning: {'heuristic_result': 13.0}
+[2025-10-28 10:06:11.723] [CustomPythonLogger] [critical] CustomPythonLogger started
+[2025-10-28 10:06:11.723] [CustomPythonLogger] [critical] CPP - size = 0; rank = 8
+[2025-10-28 10:06:11.723] [CustomPythonLogger] [warning] CPP - Biqbin::compute() started,
+params: {'what': 'params', 'where': 'pyCompute'}
+[2025-10-28 10:06:11.724] [CustomPythonLogger] [debug] CPP - Bqibin::wrapped_heuristic() start; heur_count = 1
+[2025-10-28 10:06:11.724] [CustomPythonLogger] [debug] PYT - PyBiqbin.run_heuristic(self)
+[2025-10-28 10:06:11.724] [CustomPythonLogger] [debug] CPP - Biqibin::wrapped_heuristic() end; heur value = 13
+[2025-10-28 10:06:11.724] [CustomPythonLogger] [debug] CPP - Biqbin::compute() ended, returning: {'heuristic_result': 13.0}

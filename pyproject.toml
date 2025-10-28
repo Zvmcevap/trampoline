@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=65.0", "wheel", "scikit-build", "cmake", "pybind11"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "biqbin"
+version = "3.0.0"
+description = "Python bindings for BiqBin C++ library"
+authors = [{ name = "Your Name", email = "you@example.com" }]
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = ["pybind11>=2.2", "scipy", "numpy", "mpi4py"]
+keywords = [
+    "scientific computing",
+    "parallel computing",
+    "MaxCut",
+    "QUBO",
+    "MPI",
+]

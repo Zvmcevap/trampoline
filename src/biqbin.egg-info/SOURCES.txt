@@ -1,0 +1,8 @@
+pyproject.toml
+setup.py
+src/biqbin.egg-info/PKG-INFO
+src/biqbin.egg-info/SOURCES.txt
+src/biqbin.egg-info/dependency_links.txt
+src/biqbin.egg-info/not-zip-safe
+src/biqbin.egg-info/requires.txt
+src/biqbin.egg-info/top_level.txt

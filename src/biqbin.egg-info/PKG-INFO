@@ -1,0 +1,12 @@
+Metadata-Version: 2.4
+Name: biqbin
+Version: 3.0.0
+Summary: Python bindings for BiqBin C++ library
+Author-email: Your Name <you@example.com>
+Keywords: scientific computing,parallel computing,MaxCut,QUBO,MPI
+Requires-Python: >=3.12
+Description-Content-Type: text/markdown
+Requires-Dist: pybind11>=2.2
+Requires-Dist: scipy
+Requires-Dist: numpy
+Requires-Dist: mpi4py
