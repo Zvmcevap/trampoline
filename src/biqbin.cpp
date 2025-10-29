@@ -1,4 +1,3 @@
-#include "pyspdlog.cpp"
 #include "biqbin.hpp"
 
 Biqbin::Biqbin(std::shared_ptr<DataGetterBase> dg, logger::Logger &py_logger)

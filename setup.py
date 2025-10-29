@@ -8,7 +8,8 @@ class CMakeBuild(build_ext):
     def run(self):
         # Ensure CMake is installed
         try:
-            subprocess.check_output(["cmake", "--version"])
+            version = subprocess.check_output(["cmake", "--version"], text=True)
+            print("CMake version:", version)        
         except OSError:
             raise RuntimeError("CMake must be installed to build this package")
         # Build each extension
