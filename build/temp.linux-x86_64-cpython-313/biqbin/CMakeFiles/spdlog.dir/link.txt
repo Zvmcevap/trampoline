@@ -1,1 +1,0 @@
-/home/beno/anaconda3/envs/biqbin-pybind/bin/c++ -fPIC -O3 -fexceptions -fPIC -fno-common -ffast-math -O3 -DNDEBUG -flto=auto -shared  -o /home/beno/trampoline/build/lib.linux-x86_64-cpython-313/spdlog.cpython-313-x86_64-linux-gnu.so CMakeFiles/spdlog.dir/src/pyspdlog.cpp.o

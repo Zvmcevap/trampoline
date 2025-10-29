@@ -1,5 +1,0 @@
-/home/beno/trampoline/build/temp.linux-x86_64-cpython-313/biqbin/CMakeFiles/biqbin.dir
-/home/beno/trampoline/build/temp.linux-x86_64-cpython-313/biqbin/CMakeFiles/spdlog.dir
-/home/beno/trampoline/build/temp.linux-x86_64-cpython-313/biqbin/CMakeFiles/bqp.dir
-/home/beno/trampoline/build/temp.linux-x86_64-cpython-313/biqbin/CMakeFiles/edit_cache.dir
-/home/beno/trampoline/build/temp.linux-x86_64-cpython-313/biqbin/CMakeFiles/rebuild_cache.dir
