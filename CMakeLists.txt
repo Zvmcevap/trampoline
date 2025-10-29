@@ -1,6 +1,13 @@
 cmake_minimum_required(VERSION 3.24)
 project(biqbin LANGUAGES C CXX)
-set(CMAKE_CXX_FLAGS  "-O3 -fexceptions -fPIC -fno-common -ffast-math")
+
+# O3 optimization, -fexceptions, fPIC position independant, -fno-common global vars, fast maths
+# set(CMAKE_CXX_FLAGS  "-O3 -fexceptions -fPIC -fno-common -ffast-math")
+
+# I need it verbose for debugging
+set(CMAKE_VERBOSE_MAKEFILE ON)
+set(CMAKE_CXX_FLAGS "-O3 -fexceptions -ffast-math -fno-common")
+set(CMAKE_POSITION_INDEPENDENT_CODE ON)
 
 find_package(Python3 COMPONENTS Interpreter Development REQUIRED)
 

@@ -28,8 +28,6 @@ public:
     DataGetterMaxCutDefault() = default;
     virtual ~DataGetterMaxCutDefault() override = default;
     py::array_t<double> read_file(const std::string &problem_instance) override;
-    py::array_t<double> problem_instance() const override;
-    std::string problem_instance_name() const override;
 };
 
 class PyDataGetterBase : public DataGetterBase, public py::trampoline_self_life_support

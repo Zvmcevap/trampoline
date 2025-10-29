@@ -1,5 +1,4 @@
 #include "biqbin.hpp"
-#include "spdlog/spdlog.h"
 
 class PyBiqbin : public Biqbin, public py::trampoline_self_life_support
 {

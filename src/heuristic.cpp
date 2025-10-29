@@ -1,7 +1,5 @@
 
-#include <iostream>
 #include "biqbin.hpp"
-
 
 double Biqbin::wrapped_heuristic(Problem &SP, Problem &PP, BabNode &node, std::vector<int> &x) 
 {
